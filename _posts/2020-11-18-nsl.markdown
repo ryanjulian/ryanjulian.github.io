@@ -2,7 +2,8 @@
 layout: post
 title:  "Never Stop Learning: The Effectiveness of Fine-Tuning in Robotic Reinforcement Learning"
 date:   2020-11-18 00:00:00 +00:00
-image: images/nsl.gif
+image: images/nsl_poster.webp
+video_base: images/nsl
 categories: research
 author: "Ryan Julian"
 authors: "<strong>Ryan Julian</strong>, Benjamin Swanson, Gaurav S. Sukhatme, Sergey Levine, Chelsea Finn, Karol Hausman"

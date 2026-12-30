@@ -2,7 +2,8 @@
 layout: post
 title:  "Meta-World: A Benchmark and Evaluation for Multi-Task and Meta Reinforcement Learning"
 date:   2019-10-30 00:00:00 +00:00
-image: images/metaworld.gif
+image: images/metaworld_poster.webp
+video_base: images/metaworld
 categories: research
 author: "Ryan Julian"
 authors: "Tianhe Yu, Dierdre Quillen, Zhanpeng He, <strong>Ryan Julian</strong>, Karol Hausman, Chelsea Finn, Sergey Levine"
