@@ -46,7 +46,10 @@
               </p>
             </td>
             <td style="padding:2.5%;width:40%;max-width:40%">
-              <img style="width:100%;max-width:100%" alt="profile photo" src="images/headshot_thumb.png">
+              <picture>
+                <source srcset="tn/images/headshot_thumb.webp" type="image/webp">
+                <img style="width:100%;max-width:100%" alt="profile photo" src="images/headshot_thumb.png">
+              </picture>
             </td>
           </tr>
         </table>
@@ -68,7 +71,19 @@
           {% if cat == 'research' %}
           <tr>
             <td style="padding:2.5%;width:25%;vertical-align:middle;min-width:120px">
-              <img src="tn/{{post.image}}" alt="project image" style="width:auto; height:auto; max-width:100%;" />
+              {% if post.video_base %}
+              <video autoplay loop muted playsinline preload="metadata" poster="{{post.image}}" style="width:100%; height:auto; max-width:100%; display:block;">
+                <source src="{{post.video_base}}.webm" type="video/webm">
+                <source src="{{post.video_base}}.mp4" type="video/mp4">
+                <img src="{{post.image}}" alt="{{post.title}}" style="width:auto; height:auto; max-width:100%;" />
+              </video>
+              {% else %}
+              {% assign thumb_webp = post.image | replace: '.png', '.webp' | replace: '.jpg', '.webp' | replace: '.jpeg', '.webp' %}
+              <picture>
+                <source srcset="tn/{{thumb_webp}}" type="image/webp">
+                <img src="tn/{{post.image}}" alt="{{post.title}}" style="width:auto; height:auto; max-width:100%;" />
+              </picture>
+              {% endif %}
             </td>
             <td style="padding:2.5%;width:75%;vertical-align:middle">
               <h3>{{post.title}}</h3>
